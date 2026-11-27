@@ -122,6 +122,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const emailInput = contactForm.querySelector('#email');
             const messageInput = contactForm.querySelector('#message');
 
+            // Clear any previous aria-invalid states
+            [nameInput, emailInput, messageInput].forEach(i => i && i.removeAttribute('aria-invalid'));
+
             const nameVal = nameInput ? nameInput.value.trim() : '';
             const emailVal = emailInput ? emailInput.value.trim() : '';
             const messageVal = messageInput ? messageInput.value.trim() : '';
@@ -129,6 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
             function showError(input, msg) {
+                [nameInput, emailInput, messageInput].forEach(i => i && i.removeAttribute('aria-invalid'));
                 if (input) {
                     input.setAttribute('aria-invalid', 'true');
                     input.focus();
@@ -179,7 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
             .then(async (response) => {
                 feedbackSpinner.style.display = 'none';
                 const data = await response.json().catch(() => ({}));
-                if (response.ok && (data.success || response.status === 200)) {
+                if (response.ok && data.success) {
                     setLastSent();
                     successIcon.style.display = 'block';
                     feedbackTitle.textContent = 'Message Received!';

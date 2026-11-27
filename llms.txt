@@ -14,7 +14,7 @@
 - **Frontend:** React.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS
 - **Backend:** Node.js, Express.js, Python, FastAPI, REST APIs, WebSockets
 - **Database:** MongoDB, LocalStorage
-- **Auth:** Google OAuth 2.0, API key authentication
+- **Auth:** Google OAuth 2.0
 - **Tools:** Git, GitHub, Vite, Vercel, Netlify, Postman
 
 ## Projects
@@ -30,7 +30,7 @@
 - **URL:** https://resumepro-builder.vercel.app/
 - **GitHub:** https://github.com/VIPK-GUPTA1827/resumepro-builder
 - **Stack:** React.js, Vite, jsPDF, HTML5 Canvas
-- **Features:** Real-time multi-column preview, customizable layouts, instant client-rendered vector PDF download
+- **Features:** Real-time editing preview, instant client-side PDF export
 
 ### Binance Trading Bot — Testnet Automated Trading
 - **GitHub:** https://github.com/VIPK-GUPTA1827/trading_bot
@@ -41,7 +41,7 @@
 - **URL:** https://billcraft-nu.vercel.app/
 - **GitHub:** https://github.com/VIPK-GUPTA1827/billcraft
 - **Stack:** JavaScript, HTML5, CSS3, Chart.js, LocalStorage
-- **Features:** Offline-first storage, Chart.js revenue analytics, saves data in the browser, printable receipts
+- **Features:** Saves data in the browser (LocalStorage), Chart.js revenue analytics, printable receipts
 
 ### Vortex Digital — Agency Concept
 - **URL:** https://vortex-custom.netlify.app/
@@ -55,7 +55,7 @@
 - **Features:** Service catalog, appointment request booking flow
 
 ### Starry HK Cafe — Restaurant Landing Concept
-- **URL:** https://starry-hk-cafe.netlify.app/
+- **URL:** https://starry-hong-kong-cafe.netlify.app/
 - **Stack:** HTML5, CSS3, JavaScript
 - **Features:** Food menu showcase, responsive dining experience landing
 

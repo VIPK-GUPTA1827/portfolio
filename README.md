@@ -2,7 +2,7 @@
 
 My personal portfolio site. Live: **https://vipingupta-portfolio.netlify.app/**
 
-![Preview](og-image.png)
+![Preview](og-image-v2.png)
 
 I'm a self-taught full-stack developer (MERN & Python) from Mumbai. I started coding about 2 years ago. This site shows the projects I've built so far.
 
@@ -22,9 +22,9 @@ I'm a self-taught full-stack developer (MERN & Python) from Mumbai. I started co
 
 ## How I built this & AI Transparency
 
-- **Written by me:** Core semantic HTML structure, contact form submission handling & validation logic, mobile menu toggle, scroll progress & active nav tracking, responsive layout adaptations.
-- **Built with AI assistance (Claude / AI tools):** Design iterations, butter & sage green colour palette balancing, CSS modernisations, copy clarity and review audits.
-- **Things I can explain:** How Web3Forms submits asynchronously, how the contact cooldown & honeypot spam traps work, how IntersectionObserver powers smooth entrance animations, and how Netlify security headers protect the site.
+- **Written by me:** Core semantic HTML structure, mobile menu toggle, scroll progress & active nav tracking, responsive layout adaptations, project cards integration.
+- **Written or fixed with AI help (Claude):** Contact-form validation messages (`showError`), CSP cleanup, butter & sage green colour palette balancing, copy clarity and review audits, this README.
+- **Things I can explain:** How Web3Forms submits asynchronously via fetch, what the honeypot spam trap and the 60-second cooldown in localStorage do, how IntersectionObserver triggers entrance animations, and how Netlify security headers protect the site.
 
 ## Security & Performance
 
@@ -47,17 +47,18 @@ Or use the VS Code "Live Server" extension.
 ## Folder structure
 
 ```
-index.html      main portfolio page
-style.css       design system & responsive styling
-script.js       mobile menu, typing effect, scroll animations, contact form
-404.html        custom 404 error page
-images/         optimized project screenshots + photo (WebP)
-resume/         ATS-friendly interactive web resume
-llms.txt        machine-readable summary for AI & search indexing
-robots.txt      search engine crawler directives
-sitemap.xml     SEO sitemap index
-_headers        Netlify hardened security headers
-security.txt    RFC 9116 security disclosure policy
+index.html         main portfolio page
+style.css          design system & responsive styling
+script.js          mobile menu, typing effect, scroll animations, contact form
+404.html           custom 404 error page
+og-image-v2.png    open graph social preview image
+images/            optimized project screenshots + photo (WebP)
+resume/            ATS-friendly interactive web resume (index.html, resume.js, style.css)
+llms.txt           machine-readable summary for AI & search indexing
+robots.txt         search engine crawler directives
+sitemap.xml        SEO sitemap index
+_headers           Netlify hardened security headers
+security.txt       RFC 9116 security disclosure policy
 ```
 
 ## Contact
