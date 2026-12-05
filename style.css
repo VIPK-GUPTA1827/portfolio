@@ -2083,3 +2083,19 @@ body { font-weight: 400; }
     opacity: 0.9;
     pointer-events: none;
 }
+
+#projects .project-case {
+    margin: 0.75rem 0 1rem;
+    font-size: 0.98rem;
+    line-height: 1.55;
+    color: var(--text);
+}
+
+#projects .project-case dt {
+    font-weight: 700;
+    color: var(--ink);
+}
+
+#projects .project-case dd {
+    margin: 0.15rem 0 0.65rem;
+}
